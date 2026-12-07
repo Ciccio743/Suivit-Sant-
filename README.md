@@ -2,10 +2,11 @@
 
 Appli web mobile de suivi quotidien : pas, marche, kcal, exercice, sommeil, cœur (FC repos, FC moyenne, VFC), hygiène de vie (eau, fruits et légumes, grignotages, énergie), sport, consommations (alcool, cigarettes, cannabis, autre), poids et tour de taille.
 
-- **Ma journée** : anneau des objectifs du jour, niveau et XP, saisie en un tap, messages de motivation en cas d'excès.
-- **Bilan** : plan personnalisé (IMC, besoins caloriques, protéines, eau), conseils du jour, semaine comparée, courbe de poids, séries « jours sans » et bienfaits pour le corps.
-- **Historique** : correction des 30 derniers jours.
-- **Montre** : pas-à-pas du Raccourci iOS qui copie les données Santé (Apple Watch) chaque soir à 21 h 30.
+- **Aujourd'hui** : trois anneaux (Bouger, Exercice, Pas), scores Sommeil, Récup et Discipline, niveau et XP, saisie en un tap, messages de motivation en cas d'excès.
+- **Sport** : journal des séances (cardio et muscu avec séries, reps, charges), minutes par semaine, records, progression par exercice et prochaine séance conseillée.
+- **Bilan** : plan personnalisé (IMC, besoins, protéines, eau), conseils du jour, semaine comparée, courbe de poids, séries « jours sans » avec bienfaits, historique.
+
+- **Moi** : profil, objectifs et pas-à-pas du Raccourci iOS qui copie les données Santé (Apple Watch) chaque soir à 21 h 30.
 
 Version en ligne : https://ciccio743.github.io/Suivit-Sant-/ (GitHub Pages, données gardées sur le téléphone)
 
